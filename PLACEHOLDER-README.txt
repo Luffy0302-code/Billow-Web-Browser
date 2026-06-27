@@ -9,3 +9,10 @@ Warning: THE APPLICATION CAN DOWNLOAD STUFF, BUT WE RECOMMEND PUTTING BILLOW INT
 Compatibility
 
 Compatible with Windows 8.1 and up.
+
+PUT THE THINGS IN THE RELEASE IN THE SAME FOLDER AS THE SOURCE CODE: LIKE THIS: 
+
+YOUR FOLDER NAME
+>(Folder)Dist
+>(Folder)node_modules
+>(.ico, ...everything in release)
